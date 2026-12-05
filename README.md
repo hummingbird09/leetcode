@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/hummingbird09/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hummingbird09/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/hummingbird09/leetcode/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hummingbird09/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/hummingbird09/leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/hummingbird09/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/hummingbird09/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hummingbird09/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/hummingbird09/leetcode/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3884-first-matching-character-from-both-ends](https://github.com/hummingbird09/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Prefix Sum
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/hummingbird09/leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/hummingbird09/leetcode/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/hummingbird09/leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/hummingbird09/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Recursion
 |  |
 | ------- |
